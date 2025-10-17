@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\Ninja\OneDrive - Fox Valley Technical College\C++\Week 6\IWMAssignment5MathQuiz\IWMAssignment5MathQuiz\Main.cpp(43,13): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  IWMAssignment5MathQuiz.vcxproj -> C:\Users\Ninja\OneDrive - Fox Valley Technical College\C++\Week 6\IWMAssignment5MathQuiz\x64\Debug\IWMAssignment5MathQuiz.exe
